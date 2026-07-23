@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="./product page.css">
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    
+ <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="parent-1 rounded-circle" src="./img/pexels-haberdoedas-33316045.jpg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product page.html">Product page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about us.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact us</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- 1 -->
+ <section class="video-section">
+
+    <h2>🌿 Monstera Growth Journey</h2>
+
+    <p>
+        Watch how a Monstera deliciosa grows from a young plant into a
+        lush, mature beauty, along with simple care tips for healthy growth.
+    </p>
+
+    <video controls poster="./video/3690677-hd_1906_1080_30fps.mp4">
+        <source src="./video/3690677-hd_1906_1080_30fps.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+</section>
+ <!-- 1 -->
+  <!-- 2 -->
+   <section class="plant-guide">
+
+    <h1>🌿 Plant Care Guide</h1>
+    <p>Select a plant to view its care requirements.</p>
+
+    <select id="plantSelect">
+        <option value="">Choose a Plant</option>
+        <option value="snake">Snake Plant</option>
+        <option value="monstera">Monstera Deliciosa</option>
+        <option value="spider">Spider Plant</option>
+        <option value="peace">Peace Lily</option>
+        <option value="aloe">Aloe Vera</option>
+    </select>
+
+    <div id="plantCard" class="card parent-2">
+
+        <img id="plantImage" src="./img/a.jpg" alt="Plant">
+
+        <h2 id="plantName"></h2>
+
+        <div class="info">
+            <p><strong>🌱 Size:</strong> <span id="size"></span></p>
+            <p><strong>☀️ Light:</strong> <span id="light"></span></p>
+            <p><strong>💧 Watering:</strong> <span id="water"></span></p>
+
+            <p>
+                <strong>🐾 Toxicity:</strong>
+                <span id="toxicity"></span>
+            </p>
+
+            <p>
+                <strong>🪴 Repotting:</strong>
+                <span id="repot"></span>
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+   <!-- 2 -->
+    <!-- 3 -->
+     
+<section class="tips-section">
+
+    <h1>🌿 Plant Parent Tips</h1>
+
+    <p class="subtitle">
+        Share your plant care experience and inspire fellow plant lovers!
+    </p>
+
+    <form id="tipForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="text"
+            id="plant"
+            placeholder="Plant Name"
+            required>
+
+        <textarea
+            id="tip"
+            placeholder="Share your care tips..."
+            rows="5"
+            required></textarea>
+
+        <input
+            type="file"
+            id="photo"
+            accept="image/*">
+
+        <button type="submit">
+            🌱 Share Tip
+        </button>
+
+    </form>
+
+    <div id="posts" class="posts"></div>
+
+</section>
+
+     <!-- 3 -->
+<!-- 4 -->
+ 
+<header>
+    <h1>🌿 Blooming Oasis</h1>
+
+    <div class="cart">
+        🛒 Cart
+        <span id="cartCount">0</span>
+    </div>
+</header>
+
+<div class="product">
+
+    <img
+        src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=900"
+        alt="Monstera">
+
+    <div class="details">
+
+        <h2>Monstera Deliciosa</h2>
+
+        <p class="description">
+            Large tropical leaves that instantly brighten your home.
+        </p>
+
+        <h3 id="price">$35.00</h3>
+
+        <div class="addons">
+
+            <label>
+                <input type="checkbox" id="pot">
+                Ceramic Pot (+$15)
+            </label>
+
+            <label>
+                <input type="checkbox" id="stand">
+                Wooden Plant Stand (+$25)
+            </label>
+
+        </div>
+
+        <button id="addCart">
+            Add to Cart 🛒
+        </button>
+
+    </div>
+
+</div>
+
+<div id="cartItems" class="cart-items">
+    <h2>Your Cart</h2>
+</div>
+
+
+
+<!-- 4 -->
+
+ <script src="./product page.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

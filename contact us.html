@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    
+    <link rel="stylesheet" href="./contact us.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+     <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="parent-6 rounded-circle" src="./img/pexels-haberdoedas-33316045.jpg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product page.html">Product page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about us.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact us</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <!-- 1 -->
+     <div class="chat-container">
+
+    <div class="chat-header">
+
+        🌿 Plant Specialist
+
+        <span>
+            ● Online
+        </span>
+
+    </div>
+
+
+    <div id="chatBox" class="chat-box">
+
+        <div class="message specialist">
+
+            👩‍🌾 Hi! I'm Maya, your Blooming Oasis plant specialist.
+            Tell me about your plant and I'll help you care for it!
+
+        </div>
+
+    </div>
+
+
+    <div class="typing" id="typing">
+        Specialist is typing...
+    </div>
+
+
+    <div class="chat-input">
+
+        <input 
+        type="text"
+        id="userMessage"
+        placeholder="Ask about watering, light, pests..."
+        >
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+
+</div>
+
+
+<!-- 1 -->
+ <!-- 2 -->
+  <section class="contact-section">
+
+
+<div class="contact-info">
+
+<h1>🌿 Contact Blooming Oasis</h1>
+
+<p>
+Have questions about plants, orders, or plant care?
+Our team would love to help!
+</p>
+
+
+<div class="email-box">
+
+<h3>✉️ General Inquiries</h3>
+
+<a href="mailto:hello@bloomingoasis.com">
+hello@bloomingoasis.com
+</a>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>🌱 Plant Support</h3>
+
+<p>
+Need help choosing a plant or solving a care issue?
+Our plant specialists are ready to assist.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>📦 Order Questions</h3>
+
+<p>
+Contact us for delivery updates, product questions,
+or order assistance.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<div class="form-container">
+
+
+<h2>Send Us a Message</h2>
+
+
+<form id="contactForm">
+
+
+<label>
+Name
+</label>
+
+<input 
+type="text"
+id="name"
+placeholder="Your name"
+required>
+
+
+
+<label>
+Email
+</label>
+
+<input 
+type="email"
+id="email"
+placeholder="Your email address"
+required>
+
+
+
+<label>
+Subject
+</label>
+
+<select id="subject">
+
+<option>
+General Inquiry
+</option>
+
+<option>
+Plant Care Help
+</option>
+
+<option>
+Order Support
+</option>
+
+<option>
+Feedback
+</option>
+
+</select>
+
+
+
+<label>
+Message
+</label>
+
+<textarea
+id="message"
+rows="6"
+placeholder="Write your message..."
+required></textarea>
+
+
+
+<button type="submit">
+Send Message 🌿
+</button>
+
+
+</form>
+
+
+<div id="success" class="success">
+
+Thank you! Your message has been received.
+We will reply soon.
+
+</div>
+
+
+</div>
+
+
+</section>
+
+  <!-- 2 -->
+<!-- 3 -->
+ <section class="social-section">
+
+
+<h1>🌿 Follow Blooming Oasis</h1>
+
+<p class="intro">
+Join our plant community for care tips, growing inspiration,
+and behind-the-scenes moments from our green journey.
+</p>
+
+
+
+<div class="social-links">
+
+
+<a href="#" class="instagram">
+📸 Instagram
+</a>
+
+
+<a href="#" class="facebook">
+🌱 Facebook
+</a>
+
+
+<a href="#" class="youtube">
+🎥 YouTube
+</a>
+
+
+<a href="#" class="pinterest">
+🌿 Pinterest
+</a>
+
+
+</div>
+
+
+
+<h2>Latest Plant Stories</h2>
+
+
+
+<div class="content-grid">
+
+
+
+<div class="post-card">
+
+<img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600"
+alt="Plant care tips">
+
+
+<div class="content">
+
+<h3>🌱 Weekly Plant Care Tips</h3>
+
+<p>
+Learn how to water indoor plants correctly,
+improve soil health, and keep leaves vibrant.
+</p>
+
+
+<button onclick="likePost(this)">
+❤️ <span>0</span>
+</button>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="post-card">
+
+<img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600"
+alt="Plant nursery">
+
+
+<div class="content">
+
+<h3>🌿 Behind The Scenes</h3>
+
+<p>
+Take a look inside our greenhouse where we
+prepare plants for their new homes.
+</p>
+
+
+<button onclick="likePost(this)">
+❤️ <span>0</span>
+</button>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="post-card">
+
+<img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?w=600"
+alt="Indoor garden">
+
+
+<div class="content">
+
+<h3>🏡 Indoor Jungle Inspiration</h3>
+
+<p>
+Discover creative ways to style plants in
+living rooms, offices, and small spaces.
+</p>
+
+
+<button onclick="likePost(this)">
+❤️ <span>0</span>
+</button>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="newsletter">
+
+
+<h2>🌱 Join Our Green Community</h2>
+
+<p>
+Get plant care reminders, seasonal tips,
+and new collection updates.
+</p>
+
+
+<input id="email"
+type="email"
+placeholder="Enter your email">
+
+
+<button onclick="subscribe()">
+Subscribe
+</button>
+
+
+<p id="message"></p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+ <!-- 3 -->
+<!-- footer -->
+ <div class="clock">
+
+<h1>🌿 Current Date & Time</h1>
+
+<div id="date"></div>
+
+<div id="time"></div>
+
+</div>
+ <footer class="site-footer">
+  <div class="footer-content">
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+ <!-- footer -->
+
+
+    <script src="./contact us.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

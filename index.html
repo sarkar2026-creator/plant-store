@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+   <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="parent rounded-circle" src="./img/pexels-haberdoedas-33316045.jpg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product page.html">Product page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about us.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact us</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- 1 -->
+ <div class="container">
+    <h1>🌿 Plant Matchmaker</h1>
+    <p>Answer a few questions to find your perfect plant!</p>
+
+    <div class="quiz">
+
+        <div class="question">
+            <h2>1. How much sunlight does your space get?</h2>
+
+            <label>
+                <input type="radio" name="sunlight" value="low">
+                Low Light
+            </label>
+
+            <label>
+                <input type="radio" name="sunlight" value="medium">
+                Bright Indirect Light
+            </label>
+
+            <label>
+                <input type="radio" name="sunlight" value="high">
+                Direct Sun
+            </label>
+        </div>
+
+        <div class="question">
+            <h2>2. How much plant care can you provide?</h2>
+
+            <label>
+                <input type="radio" name="care" value="easy">
+                Low Maintenance
+            </label>
+
+            <label>
+                <input type="radio" name="care" value="moderate">
+                Moderate Care
+            </label>
+
+            <label>
+                <input type="radio" name="care" value="expert">
+                I Love Challenging Plants
+            </label>
+        </div>
+
+        <div class="question">
+            <h2>3. Do you need a pet-friendly plant?</h2>
+
+            <label>
+                <input type="radio" name="pet" value="yes">
+                Yes
+            </label>
+
+            <label>
+                <input type="radio" name="pet" value="no">
+                No
+            </label>
+        </div>
+
+        <button onclick="findPlant()">Find My Plant 🌱</button>
+
+    </div>
+
+    <div id="result" class="result"></div>
+
+</div>
+ <!-- 1 -->
+<!-- 2 -->
+ <div class="container">
+
+<h1>🌿 Vibrant Plant Collection 🌿</h1>
+
+<div class="collage">
+
+<div class="photo large">
+<img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80" alt="Monstera Plant">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=80" alt="Snake Plant">
+</div>
+
+<div class="photo tall">
+<img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=700&q=80" alt="Palm Plant">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=80" alt="ZZ Plant">
+</div>
+
+<div class="photo wide">
+<img src="https://images.unsplash.com/photo-1519336056116-bc0f1771dec8?auto=format&fit=crop&w=900&q=80" alt="Aloe Vera">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=700&q=80" alt="Fern">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=700&q=80" alt="Fiddle Leaf Fig">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1509423350716-97f2360af9f0?auto=format&fit=crop&w=700&q=80" alt="Succulent">
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=700&q=80" alt="House Plants">
+</div>
+
+</div>
+
+</div>
+ <!-- 2 -->
+  <!-- 3 -->
+   
+<!-- Popular Houseplants -->
+
+<section>
+
+<h2 class="section-title">🌿 Popular Houseplants</h2>
+
+<p class="section-subtitle">
+Discover customer favorites that brighten every home.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=11">
+<div class="card-content">
+<h3>Monstera Deliciosa</h3>
+<p>Famous for its dramatic split leaves and tropical appearance.</p>
+<a href="#" class="btn">Learn More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=12">
+<div class="card-content">
+<h3>Snake Plant</h3>
+<p>Low-maintenance and perfect for beginners.</p>
+<a href="#" class="btn">Learn More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=13">
+<div class="card-content">
+<h3>Peace Lily</h3>
+<p>Elegant white blooms with excellent air-purifying qualities.</p>
+<a href="#" class="btn">Learn More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=14">
+<div class="card-content">
+<h3>Spider Plant</h3>
+<p>Pet-friendly and produces charming cascading foliage.</p>
+<a href="#" class="btn">Learn More</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- Curated Collection -->
+
+<section style="background:#eef9f0;">
+
+<h2 class="section-title">🌱 Curated Collections</h2>
+
+<p class="section-subtitle">
+Hand-picked themed plant sets for every lifestyle.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=21">
+<div class="card-content">
+<h3>Beginner Bundle</h3>
+<p>Easy-care plants that thrive with minimal attention.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=22">
+<div class="card-content">
+<h3>Pet-Friendly Picks</h3>
+<p>Beautiful plants that are safe for curious cats and dogs.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=23">
+<div class="card-content">
+<h3>Tropical Escape</h3>
+<p>Create a lush indoor jungle with vibrant tropical plants.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=24">
+<div class="card-content">
+<h3>Desk Plant Collection</h3>
+<p>Compact greenery perfect for offices and study spaces.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+<!-- Care Guides -->
+
+<section>
+
+<h2 class="section-title">💧 Plant Care Guides</h2>
+
+<p class="section-subtitle">
+Helpful tips to keep your indoor garden healthy and thriving.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<h3>💦 Watering Guide</h3>
+<p>Learn when and how much to water different plant varieties.</p>
+<a href="#" class="btn">Read Guide</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>☀️ Lighting Tips</h3>
+<p>Find the perfect spot based on each plant's sunlight needs.</p>
+<a href="#" class="btn">Read Guide</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>🌿 Repotting Basics</h3>
+<p>Know when it's time to upgrade your plant's home.</p>
+<a href="#" class="btn">Read Guide</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>🐛 Pest Prevention</h3>
+<p>Protect your plants naturally from common indoor pests.</p>
+<a href="#" class="btn">Read Guide</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section style="background:#eef9f0;">
+
+<div class="about">
+
+<div>
+<img src="https://picsum.photos/700/550?random=30" alt="Indoor Plants">
+</div>
+
+<div>
+
+<h2>About <span class="highlight">Blooming Oasis</span></h2>
+
+<p>
+Blooming Oasis is dedicated to helping plant lovers create
+beautiful indoor spaces filled with healthy, vibrant greenery.
+Whether you're a first-time plant parent or an experienced collector,
+our carefully selected plants and expert advice make growing easier.
+</p>
+
+<p>
+We believe every home deserves a touch of nature. From stylish
+houseplants and themed collections to practical care guides,
+our mission is to inspire confidence and joy in every plant journey.
+</p>
+
+<p>
+🌿 Healthy Plants • 🚚 Fast Delivery • 💚 Expert Support
+</p>
+
+<a href="#" class="btn">Our Story</a>
+
+</div>
+
+</div>
+
+</section>
+
+   <!-- 3 -->
+
+
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
